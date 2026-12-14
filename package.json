@@ -7,11 +7,16 @@
     "build": "vite build",
     "preview": "vite preview"
   },
-  "keywords": ["restaurant", "marketing", "ai", "seo"],
+  "keywords": [
+    "restaurant",
+    "marketing",
+    "ai",
+    "seo"
+  ],
   "author": "",
   "license": "ISC",
   "description": "AI-powered restaurant marketing platform",
   "devDependencies": {
-    "vite": "^6.4.1"
+    "vite": "^6.4.4"
   }
 }
